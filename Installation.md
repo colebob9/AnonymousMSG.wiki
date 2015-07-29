@@ -1,4 +1,4 @@
-1 . Download a ZIP file of the repository. (Use the "Download ZIP button on the [main page](https://github.com/colebob9/AnonymousMSG), or use [this link](https://github.com/colebob9/AnonymousMSG/archive/master.zip)) 
+1 . Download a ZIP file of the repository. (Use the "Download ZIP" button on the [main page](https://github.com/colebob9/AnonymousMSG), or use [this link](https://github.com/colebob9/AnonymousMSG/archive/master.zip)) 
 
 If you want a more tested and stable version, use the [latest release](https://github.com/colebob9/AnonymousMSG/releases/latest) from the [releases page](https://github.com/colebob9/AnonymousMSG/releases).
 
